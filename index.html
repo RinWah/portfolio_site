@@ -28,9 +28,9 @@
       <li><a href="#objective">Objective</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#research">Research</a></li>
       <li><a href="#education">Education</a></li>
       <li><a href="#skills">Skills</a></li>
-      <li><a href="#clubs">Clubs</a></li>
     </ul>
   </nav>
 
@@ -38,29 +38,26 @@
     <section id="profile-picture" class="fade-in">
       <img src="images/pfp.jpg" alt="Rin Pereira" class="profile-pic">
     <section id="objective" class="fade-in">
-      <h2>Computer Science Undergraduate | Java, Python, Web Development</h2>
-      <p>Motivated Computer Science undergraduate experienced with Java, Python, and web development.
-        Strong problem-solving ability, fast leaner, and effective collaborator. Seeking a 
-        Software Engineer internship to apply programming skills in real-world development 
-        environments. 
+      <h2>Backend Engineer | Python, TypeScript, FastAPI, System Design</h2>
+      <p>Computer Science graduate with hands-on experience shipping production backend services, microservices, & data pipelines. Passionate about system design, AI integration, & writing scalable code. Seeking a Software Engineer role to build robust, performant systems at scale.
       </p>
     </section>
 
     <section id="skills" class="fade-in">
       <h2>Skills</h2>
       <ul>
-        <li>Java, Python, Javascript</li>
-        <li>HTML5/CSS3, responsive web development</li>
-        <li>Object-oriented programming (OOP)</li>
-        <li>Debugging & troubleshooting</li>
-        <li>Git & GitHub version control</li>
-        <li>Leadership & team collaboration</li>
+        <li><strong>Languages:</strong> Python, JavaScript, TypeScript, SQL, Java, C++</li>
+        <li><strong>Backend & Systems:</strong> REST APIs, FastAPI, Pydantic, Event-Driven Architecture, Microservices, JWT Auth, System Design</li>
+        <li><strong>Data & Cloud:</strong> PostgreSQL, SQLite, Supabase, Docker, AWS (Lambda, RDS), LLM Integration (Gemini, Gemma)</li>
+        <li><strong>Frontend:</strong> React, HTML5/CSS3, responsive design, Flexbox</li>
+        <li><strong>Tools & Practices:</strong> Git/GitHub, Jira, ETL, CI-friendly testing, Docker, Pydantic validation</li>
     </section>
 
     <section id="education" class="fade-in">
       <h2>Education</h2>
       <h3>Bachelor of Science in Computer Science</h3>
-      <p>Virginia Commonwealth University, Richmond VA | GPA: 3.0</p>
+      <p>Virginia Commonwealth University, Richmond VA | Aug 2023 – Dec 2026</p>
+      <p>Software Engineering Concentration | Minor in Artificial Intelligence | Major GPA: 3.33</p>
       <ul>
         <li>Awarded merit-based scholarship for outstanding academic performance. </li>
         <li>Awarded volunteer-based scholarship from First Generation Student Organization.</li>
@@ -70,35 +67,79 @@
     <section id="experience" class="fade-in">
       <h2>Experience</h2>
       <div class="item">
+        <h3>Backend AI Engineer Intern @ FlyRank AI</h3>
+        <p class="date">June 2026 – Sept 2026</p>
+        <ul>
+          <li>Designed & shipped production backend services in FastAPI/Pydantic, including Dockerized Postgres-backed CRUD API & Supabase-authenticated API built with repository pattern & dependency injection.</li>
+          <li>Owned data pipeline service converting GitHub repositories into study notes via Gemini API; added SQLite caching layer that cut repeat-query latency by 15x.</li>
+          <li>Built compliant web scraper enforcing robots.txt policies with retry logic distinguishing transient from permanent failures.</li>
+          <li>Designed & executed 5-run case-study automation workflow (NotebookLM + Claude) that cut documentation time by 64% while managing concurrent General AI Fluency track.</li>
+        </ul>
+      </div>
+
+      <div class="item">
         <h3>Programming Instructor @ CodeWizardsHQ</h3>
         <p class="date">June 2024 - July 2025</p>
         <ul>
-          <li>Developed interactive browser-based games using JavaScript, HTML, and CSS, 
-            teaching middle-school students core programming concepts, resulting in consistently 
-            high student engagement. </li>
-          <li>Delivered structures lessons in Python and Java by breaking down complex 
-            ideas into accessible steps, improving student comprehension and project 
-            completion rates.
-          </li>
-          <li>Earned monthly Outstanding Instructor feedback by maintaining strong organization, 
-            clear communication, and student-centered teaching practices. 
-          </li>
+          <li>Led Python backend fundamentals curriculum & API design to distributed cohorts; led code reviews focused on system architecture & scalability.</li>
+          <li>Developed interactive browser-based games using JavaScript, HTML, & CSS, teaching middle-school students core programming concepts, resulting in consistently high student engagement.</li>
+          <li>Earned monthly Outstanding Instructor feedback by maintaining strong organization, clear communication, & student-centered teaching practices.</li>
         </ul>
       </div>
     </section>
 
     <section id="projects" class="fade-in">
       <h2>Projects</h2>
+      
+      <div class="item">
+        <h3>Senior Capstone: GitHub-Jira Integration</h3>
+        <p class="date">Sep 2025 – May 2026</p>
+        <ul>
+          <li>Co-led team building event-driven AWS microservice syncing GitHub & Jira; drove architectural pivot from GitHub Apps to AWS-based routing after evaluating tradeoffs.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <h3>StudyGemma: AI Study Buddy</h3>
+        <p class="date">May 2026 – July 2026</p>
+        <ul>
+          <li>Built end-to-end React + FastAPI application that transformed lecture notes into study materials using Gemma LLM, with fallback logic between OpenRouter & Google AI APIs.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <h3>Comet: Personal Finance Analytics Platform</h3>
+        <p class="date">June 2026 – Present</p>
+        <ul>
+          <li>Designed & implemented transaction-sorting feature plus architected deduplication feature for full-stack personal finance platform (React, TypeScript, Express.js/TypeORM).</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <h3>FlyRank Task API</h3>
+        <p class="date">August 2026</p>
+        <ul>
+          <li>Built & published standalone CRUD task-management API (FastAPI, PostgreSQL) with full test coverage.</li>
+        </ul>
+      </div>
+
       <div class="item">
         <h3><a href="https://rinwah.github.io/kpop-site/" target="_blank">K-Pop Fan Website</a></h3>
         <p class="date">June 2025 - Present</p>
         <ul>
-          <li>Designed and deployed a responsive multi-page site using semantic HTML5, CSS, 
-            Flexbox, and mobile-first layouts, improving load time and readability across devices.
-          </li>
-          <li>Integrated artist bios, discographies, and galleries by structuring reusable 
-            components and clean file organization, simplifying future feature updates. 
-          </li> 
+          <li>Designed & deployed a responsive multi-page site using semantic HTML5, CSS, Flexbox, & mobile-first layouts, improving load time & readability across devices.</li>
+          <li>Integrated artist bios, discographies, & galleries by structuring reusable components & clean file organization, simplifying future feature updates.</li> 
+        </ul>
+      </div>
+    </section>
+
+    <section id="research" class="fade-in">
+      <h2>Research</h2>
+      <div class="item">
+        <h3>CGARP: Procedural Texture Generation Research</h3>
+        <p class="date">May 2026 – Dec 2026</p>
+        <ul>
+          <li>Led research into procedural texture generation with Perlin noise; reverse-engineered target outputs via parameter extraction & validated against ground truth.</li>
         </ul>
       </div>
     </section>
@@ -116,59 +157,7 @@
       </ul>
     </section>
 
-    <section id="clubs" class="fade-in">
-      <h2>Clubs & Leadership</h2>
 
-      <div class="item">
-        <h3>Robotics Team - Captain & Member</h3>
-        <p class="date">Sep 2019 - Jun 2023</p>
-        <ul>
-          <li>Led a team of builders and programmers through the VEX V5 program, 
-            coordinating design and testing of competition robots.
-          </li>
-          <li>Engineered mechanisms to launch discs and blocks and stabilize on seesaws using 
-            iterative prototyping, advancing team performance to state-level competition in 
-            2022. 
-          </li>
-
-        </ul>
-      </div>
-
-      <div class="item">
-        <h3>Emerging Leadership Program</h3>
-        <p class="date">Aug 2023 - Dec 2023</p>
-        <ul>
-          <li>
-            Collaborated with student leaders to improve campus awareness of dining and 
-            food options, expanding outreach to first-year students. 
-          </li>
-          <li>
-            Volunteered in leadership and community events, including a service activities 
-            with local organizations. 
-          </li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <h3>Computer Science Mentorship Program</h3>
-        <p class="date">Sep 2023 - Dec 2023</p>
-        <ul>
-          <li>➔	Built a starter portfolio and set up Git/GitHub workflows, gaining 
-            foundational experience in version control and professional coding practices.
-          </li> 
-        </ul>
-      </div>
-
-      <div class="item">
-        <h3>First Generation Student Organization</h3>
-        <p class="date">Sep 2023 - Dec 2024</p>
-        <ul>
-          <li>➔	Engaged in workshops on academic success, career readiness, and identity 
-            development, strengthening confidence as a first-generation student in tech. 
-          </li>
-        </ul>
-      </div>
-    </section>
   </main>
   <footer>
     <p>© 2025 Rin Pereira. All Rights Reserved.</p>
